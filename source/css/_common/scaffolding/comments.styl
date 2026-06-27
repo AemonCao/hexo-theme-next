@@ -40,3 +40,64 @@
     padding-top: 0;
   }
 }
+
+.old-comments {
+  background: var(--content-bg-color);
+  padding: 0 2px;
+}
+
+.old-comments-header {
+  align-items: baseline;
+  border-bottom: 1px solid var(--body-bg-color);
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5em 1em;
+  justify-content: space-between;
+  margin-bottom: .75em;
+  padding-bottom: .75em;
+}
+
+.old-comments-title {
+  font-size: 1.15em;
+  margin: 0;
+}
+
+.old-comments-count,
+.old-comment-meta {
+  color: var(--text-color);
+  font-size: .875em;
+  opacity: .72;
+}
+
+.old-comments-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.old-comment-item {
+  border-bottom: 1px solid var(--body-bg-color);
+  padding: 1em 0;
+
+  &:last-child {
+    border-bottom: 0;
+  }
+}
+
+.old-comment-meta {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35em .75em;
+}
+
+.old-comment-author {
+  font-weight: 600;
+}
+
+.old-comment-content {
+  line-height: 1.8;
+  margin-top: .45em;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
