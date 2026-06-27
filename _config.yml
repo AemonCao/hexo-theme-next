@@ -635,7 +635,7 @@ changyan:
 # Valine
 # For more information: https://valine.js.org, https://github.com/xCss/Valine
 valine:
-  enable: true
+  enable: false
   appid: dXrGvgAadbIcmIt5BIuqak9X-gzGzoHsz
   appkey: BvQ660cw9YNVNjakRNfdsq1L
   notify: false # Mail notifier
@@ -650,6 +650,23 @@ valine:
   recordIP: true # Whether to record the commenter IP
   serverURLs: # When the custom domain name is enabled, fill it in here (it will be detected automatically by default, no need to fill in)
   #post_meta_order: 0
+
+# Giscus
+# For more information: https://giscus.app, https://github.com/giscus/giscus
+giscus:
+  enable: true
+  repo: AemonCao/AemonCao.github.io
+  repo_id: MDEwOlJlcG9zaXRvcnkyNDQ1NDY0NjE=
+  category: Announcements
+  category_id: DIC_kwDODpN7nc4DAA13
+  mapping: pathname
+  strict: 1
+  reactions_enabled: 1
+  emit_metadata: 0
+  input_position: bottom
+  theme: preferred_color_scheme
+  lang: zh-CN
+  loading: lazy
 
 # LiveRe comments system
 # You can get your uid from https://livere.com/insight/myCode (General web site)
